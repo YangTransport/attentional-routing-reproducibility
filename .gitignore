@@ -1,0 +1,11 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+build/
+code/mtdosp_core.c
+code/mtdosp_core.html
+Results/*
+!Results/README.md
